@@ -1,0 +1,29 @@
+/* ==========================================================================
+   ESTILOS PERSONALIZADOS (COMPLEMENTOS DE TAILWIND)
+   ========================================================================== */
+
+/* Comportamiento global */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Efectos de la terminal de comandos */
+.terminal-shadow {
+    box-shadow: 0 0 30px rgba(16, 185, 129, 0.05);
+}
+
+/* Ocultar barra de scroll en componentes específicos */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+.no-scrollbar {
+    -ms-overflow-style: none;  /* IE y Edge */
+    scrollbar-width: none;     /* Firefox */
+}
+
+/* Reseteo de inputs del formulario */
+input:focus, 
+textarea:focus {
+    outline: none !important;
+    box-shadow: none !important;
+}
