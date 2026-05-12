@@ -2,11 +2,6 @@
    ESTILOS PERSONALIZADOS (COMPLEMENTOS DE TAILWIND)
    ========================================================================== */
 
-/* Comportamiento global */
-html {
-    scroll-behavior: smooth;
-}
-
 /* Efectos de la terminal de comandos */
 .terminal-shadow {
     box-shadow: 0 0 30px rgba(16, 185, 129, 0.05);
@@ -26,4 +21,29 @@ input:focus,
 textarea:focus {
     outline: none !important;
     box-shadow: none !important;
+}
+
+/* Bloqueo de scroll cuando el menú móvil está abierto */
+body.no-scroll {
+    overflow: hidden;
+}
+
+/* Animación sutil para los links del menú móvil */
+#menu-panel a {
+    position: relative;
+}
+#menu-panel .menu-link::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 2px;
+    height: 0;
+    background: #10b981;
+    border-radius: 0 2px 2px 0;
+    transition: height 0.2s ease;
+}
+#menu-panel .menu-link:hover::before {
+    height: 1.5rem;
 }
